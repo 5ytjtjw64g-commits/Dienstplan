@@ -1,5 +1,5 @@
 /* Offline-Speicher für die App-Dateien. Daten der Nutzer:innen bleiben im Browser-Speicher, nicht hier. */
-const CACHE = 'dienstplan-5491e70852';
+const CACHE = 'dienstplan-dd3a1f4daa';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
